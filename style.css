@@ -1,0 +1,38 @@
+body{
+    background-color:purple;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding:0;
+    height: 100vh;
+    display: flex;
+}
+
+.container{
+    max-width: 560px;
+    width: 100%;
+    background-color:rgb(77, 11, 183);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 black;
+}
+
+.user-details{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+}
+
+.user-input{
+    font-size: 18px;
+    height: 60px;
+}
+
+
+p{
+    padding-bottom: 8% ;
+}
+
+
